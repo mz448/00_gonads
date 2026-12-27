@@ -1,0 +1,27 @@
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Alignment files
+*.sam
+*.bam
+*.bai
+*.cram
+
+# Compressed archives
+*.tar.gz
+*.zip
+
+# Log and temporary files
+*.log
+*.tmp
+
+# R environment
+.Rhistory
+.RData
+.Rproj.user/
+
+# macOS system files
+.DS_Store
