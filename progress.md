@@ -12,5 +12,5 @@ ____
 # To do:
 
 - [x] [SOLVED: 20261227] set up the repository in: server, PC and github 
-- [ ] Copy the trimmed reads
-- [ ] 
+- [x] Copy the trimmed reads
+- [ ] Adjust the alignment to Ppara only and to be 
