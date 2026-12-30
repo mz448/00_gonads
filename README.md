@@ -32,4 +32,9 @@ Choices made: UTRs merged into exons, all isoforms kept, unique mappers only.
 ## Next steps
 - [ ] Check the strongest genes in the alignments
 - [ ] Add functional annotation (gene names)
-- [ ] Refine pieline to analyze the piRNA data
+- [ ] Refine pipeline to analyze the piRNA data
+
+----
+
+## To Do
+- [ ] organize smallRNAseq reads
