@@ -37,4 +37,4 @@ Choices made: UTRs merged into exons, all isoforms kept, unique mappers only.
 ----
 
 ## To Do
-- [ ] organize smallRNAseq reads
+- [x] 20261229 compile/organize smallRNAseq reads
